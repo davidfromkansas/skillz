@@ -1,0 +1,10 @@
+interface:
+  display_name: "Summarize URL"
+  short_description: "Summarize URLs with Exa highlights"
+  default_prompt: "Use $summarize-url to summarize this URL with a TL;DR, key points, supporting details, and notable quotes."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "exa"
+      description: "Exa MCP tools for web search, page fetch, and highlights."
